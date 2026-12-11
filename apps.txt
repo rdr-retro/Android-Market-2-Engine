@@ -53939,6 +53939,111 @@ type=recommended
 
 
 
+name=Battle Royale
+developer=Ongki A Febriananda
+starts=
+iconname=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/Battle+Royale_4.1_APKPure.png
+screenshot1=c1.png
+screenshot2=c2.png
+screenshot3=c3.png
+category=apps
+minandroid=3.0
+appversion=4.1
+package=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/Battle+Royale_4.1_APKPure.apk
+description=
+verify=on
+type=recommended
+
+name=PES 2011 by JWN
+developer=Android
+starts=
+iconname=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/PES 2011 Original.png
+screenshot1=c1.png
+screenshot2=c2.png
+screenshot3=c3.png
+category=apps
+minandroid=1.6
+appversion=0.0.0
+package=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/PES 2011 Original.apk
+description=
+verify=on
+type=recommended
+
+name=WhatsApp
+developer=WhatsApp Legacy Local Patch
+starts=
+iconname=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/WhatsApp_2.0.png
+screenshot1=c1.png
+screenshot2=c2.png
+screenshot3=c3.png
+category=apps
+minandroid=4.0
+appversion=2.0
+package=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/WhatsApp_2.0.apk
+description=
+verify=on
+type=recommended
+
+name=WhatsApp
+developer=WhatsApp Legacy Local Patch
+starts=
+iconname=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/WhatsApp_2.0-2.png
+screenshot1=c1.png
+screenshot2=c2.png
+screenshot3=c3.png
+category=apps
+minandroid=4.0
+appversion=2.0
+package=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/WhatsApp_2.0-2.apk
+description=
+verify=on
+type=recommended
+
+name=Angry Birds
+developer=Rovio Mobile Ltd
+starts=
+iconname=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/angry-birds-6-2-0.png
+screenshot1=c1.png
+screenshot2=c2.png
+screenshot3=c3.png
+category=apps
+minandroid=4.1
+appversion=6.2.0
+package=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/angry-birds-6-2-0.apk
+description=
+verify=on
+type=recommended
+
+name=Turbo Dismount
+developer=Secret Exit Ltd.
+starts=
+iconname=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/com.png
+screenshot1=c1.png
+screenshot2=c2.png
+screenshot3=c3.png
+category=apps
+minandroid=4.1
+appversion=1.43.0
+package=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/com.apk
+description=
+verify=on
+type=recommended
+
+name=CPU-Z
+developer=CPUID
+starts=
+iconname=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/cpu-z-1-41.png
+screenshot1=c1.png
+screenshot2=c2.png
+screenshot3=c3.png
+category=apps
+minandroid=4.2
+appversion=1.41
+package=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/cpu-z-1-41.apk
+description=
+verify=on
+type=recommended
+
 
 
 
