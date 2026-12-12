@@ -58139,6 +58139,51 @@ verify=on
 type=recommended
 
 
+name=WhatsApp
+developer=WhatsApp Legacy 2.0
+starts=
+iconname=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/WhatsappLegacy_ARM-v6.png
+screenshot1=c1.png
+screenshot2=c2.png
+screenshot3=c3.png
+category=apps
+minandroid=4.0
+appversion=2.0
+package=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/WhatsappLegacy_ARM-v6.apk
+description=
+verify=on
+type=recommended
+
+name=WhatsApp
+developer=WhatsApp Legacy R9 Test
+starts=
+iconname=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/WhatsappLegacy_ARM-v6_Gingerbread.png
+screenshot1=c1.png
+screenshot2=c2.png
+screenshot3=c3.png
+category=apps
+minandroid=2.3.3
+appversion=2.8.3325
+package=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/WhatsappLegacy_ARM-v6_Gingerbread.apk
+description=
+verify=on
+type=recommended
+
+name=WhatsApp
+developer=WhatsApp Legacy 2.0
+starts=
+iconname=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/WhatsappLegacy_ARM-v7.png
+screenshot1=c1.png
+screenshot2=c2.png
+screenshot3=c3.png
+category=apps
+minandroid=4.0
+appversion=2.0
+package=https://raw.githubusercontent.com/rdr-retro/Android-Market-2-Engine/main/WhatsappLegacy_ARM-v7.apk
+description=
+verify=on
+type=recommended
+
 
 
 
